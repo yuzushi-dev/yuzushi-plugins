@@ -24,7 +24,7 @@
         "source": "git-subdir",
         "url": "https://github.com/yuzushi-dev/Sando.git",
         "path": "plugins/sando",
-        "ref": "v0.8.4"
+        "ref": "v0.9.0"
       },
       "policy": {
         "installation": "AVAILABLE",

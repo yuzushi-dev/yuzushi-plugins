@@ -25,9 +25,13 @@ const codexSessionHandoff = plugin(codexMarketplace, 'session-handoff', 'Codex m
 for (const [label, entry] of [['Claude', claudeSessionHandoff], ['Codex', codexSessionHandoff]]) {
   assert.equal(entry.source.source, 'url', `${label} session-handoff source type`);
   assert.equal(entry.source.url, expectedSessionHandoffUrl, `${label} session-handoff source URL`);
-  assert.equal(entry.source.ref, 'v0.7.6', `${label} session-handoff source ref`);
 }
-assert.equal(claudeSessionHandoff.version, '0.7.6', 'Claude session-handoff version');
+// Claude installs the slim payload built on the session-handoff `claude-plugin` branch
+// (tag claude-v<version>, pinned by sha); Codex installs the full repository tag.
+assert.equal(claudeSessionHandoff.source.ref, `claude-v${claudeSessionHandoff.version}`, 'Claude session-handoff source ref');
+assert.match(claudeSessionHandoff.source.sha ?? '', /^[0-9a-f]{40}$/, 'Claude session-handoff source sha');
+assert.equal(claudeSessionHandoff.version, '0.7.7', 'Claude session-handoff version');
+assert.equal(codexSessionHandoff.source.ref, 'v0.7.6', 'Codex session-handoff source ref');
 
 const expectedSandoUrl = 'https://github.com/yuzushi-dev/Sando.git';
 const claudeSando = plugin(claudeMarketplace, 'sando', 'Claude marketplace');
