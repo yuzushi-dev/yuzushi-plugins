@@ -12,7 +12,7 @@ Create handoffs and continue work in a fresh session. It also supports migrating
 
 Repository: https://github.com/yuzushi-dev/session-handoff
 
-Choose one install path, npx or plugin, not both: installing both registers the MCP server and skill twice, and `session-handoff doctor` then reports `duplicate_mcp` and `duplicate_skill`.
+Choose one install path, npx or plugin, not both: an npx install made before the plugin leaves its own MCP server and skill registration, and `session-handoff doctor` then reports `duplicate_mcp` and `duplicate_skill`.
 
 ### Install with npx
 
