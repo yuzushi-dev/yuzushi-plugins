@@ -31,7 +31,7 @@ for (const [label, entry] of [['Claude', claudeSessionHandoff], ['Codex', codexS
 // `codex-plugin` branch (tag codex-v<version>).
 assert.equal(claudeSessionHandoff.source.ref, `claude-v${claudeSessionHandoff.version}`, 'Claude session-handoff source ref');
 assert.match(claudeSessionHandoff.source.sha ?? '', /^[0-9a-f]{40}$/, 'Claude session-handoff source sha');
-assert.equal(claudeSessionHandoff.version, '0.7.8', 'Claude session-handoff version');
+assert.equal(claudeSessionHandoff.version, '0.7.9', 'Claude session-handoff version');
 assert.equal(codexSessionHandoff.source.ref, `codex-v${claudeSessionHandoff.version}`, 'Codex session-handoff source ref');
 
 const expectedSandoUrl = 'https://github.com/yuzushi-dev/Sando.git';

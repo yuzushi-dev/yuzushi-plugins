@@ -15,11 +15,11 @@
       "source": {
         "source": "url",
         "url": "https://github.com/yuzushi-dev/session-handoff.git",
-        "ref": "claude-v0.7.8",
-        "sha": "cba747ab320ae34f9da47302aff184bcdabca379"
+        "ref": "claude-v0.7.9",
+        "sha": "70ea92db116cfffde1522087b1bee1cd5fc8c77c"
       },
       "description": "Create handoffs and migrate sessions between Claude Code and Codex.",
-      "version": "0.7.8",
+      "version": "0.7.9",
       "author": { "name": "yuzushi-dev" },
       "license": "MIT",
       "category": "productivity",
@@ -31,10 +31,10 @@
         "source": "git-subdir",
         "url": "https://github.com/yuzushi-dev/Sando.git",
         "path": "adapters/claude/sando",
-        "ref": "v0.9.1"
+        "ref": "v0.9.2"
       },
       "description": "Bound repeated tool-output context locally in Claude Code with deterministic hooks, provider accounting, and explicit local routes.",
-      "version": "0.9.1",
+      "version": "0.9.2",
       "author": { "name": "yuzushi-dev" },
       "license": "MIT",
       "category": "productivity",
